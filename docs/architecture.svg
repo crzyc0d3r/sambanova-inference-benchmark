@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="861" height="894" viewBox="0 0 861 894" role="img" aria-labelledby="title description">
+  <title id="title">SambaNova Inference Benchmark workflow from CLI budgets and explicit mode to Per-turn JSON and conservative totals</title>
+  <desc id="description">CLI budgets and explicit mode → Sequential conversation loop. Sequential conversation loop → Native OpenAI SDK: streaming and include_usage. Native OpenAI SDK: streaming and include_usage → SambaNova API in live mode. Native OpenAI SDK: streaming and include_usage → Synthetic MockTransport in demo mode. SambaNova API in live mode → Text events and final usage. Synthetic MockTransport in demo mode → Text events and final usage. Text events and final usage → Validate finish event, timings and token counts. Validate finish event, timings and token counts → Per-turn JSON and conservative totals. Validate finish event, timings and token counts → Sequential conversation loop (Append assistant answer and follow-up).</desc>
+  <style>
+    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
+    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
+    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
+    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
+    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
+    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
+    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
+    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
+      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
+    }
+  </style>
+  <defs>
+    <g id="i-check" class="glyph"><circle cx="24" cy="24" r="20"/><path d="m14 24 7 7 14-15"/></g>
+    <g id="i-code" class="glyph"><path d="M14 12 3 24l11 12m20-24 11 12-11 12M29 6 19 42"/></g>
+    <g id="i-doc" class="glyph"><path d="M10 4h19l9 9v31H10zM28 4v11h10M16 22h15M16 29h15M16 36h9"/></g>
+    <g id="i-grid" class="glyph"><rect x="5" y="5" width="38" height="38" rx="5"/><path d="M5 17h38M5 30h38M18 5v38m13-38v38"/></g>
+    <g id="i-send" class="glyph"><path d="M3 20 44 5 30 44l-9-16ZM21 28 44 5M21 28l-4 12 9-5"/></g>
+    <g id="i-shield" class="glyph"><path d="M24 3 6 10v10q0 15 18 25 18-10 18-25V10zM15 23l6 6 12-13"/></g>
+    <g id="i-wave" class="glyph"><path d="M4 21v6m7-15v24m7-32v40m7-28v16m7-23v30m7-23v16m6-11v6" stroke-width="4"/></g>
+  </defs>
+  <rect x="1" y="1" width="859" height="892" rx="22" class="page"/>
+  <g transform="translate(26 26)">
+    <g class="gray"><path d="M546,76.3 C546,86.53 546,97.81 546,108.69" class="edge-bg"/><path d="M546,76.3 C546,86.53 546,97.81 546,108.69" class="edge"/><polygon class="arrow" points="549.61,108.4 546,118.7 542.4,108.4"/></g>
+    <g class="gray"><path d="M517.88,199.27 C509.65,210.18 500.43,222.39 491.42,234.33" class="edge-bg"/><path d="M517.88,199.27 C509.65,210.18 500.43,222.39 491.42,234.33" class="edge"/><polygon class="arrow" points="494.33,236.46 485.25,242.51 488.57,232.12"/></g>
+    <g class="gray"><path d="M333.21,345.45 C300.95,359.44 266.05,374.58 234.71,388.18" class="edge-bg"/><path d="M333.21,345.45 C300.95,359.44 266.05,374.58 234.71,388.18" class="edge"/><polygon class="arrow" points="236.47,391.35 225.58,392.14 233.6,384.74"/></g>
+    <g class="gray"><path d="M446,345.45 C446,356.52 446,368.31 446,379.48" class="edge-bg"/><path d="M446,345.45 C446,356.52 446,368.31 446,379.48" class="edge"/><polygon class="arrow" points="449.61,379.47 446,389.77 442.4,379.47"/></g>
+    <g class="gray"><path d="M230.27,470.42 C264.54,484.01 303.51,499.48 338.82,513.48" class="edge-bg"/><path d="M230.27,470.42 C264.54,484.01 303.51,499.48 338.82,513.48" class="edge"/><polygon class="arrow" points="339.74,509.97 347.98,517.12 337.08,516.67"/></g>
+    <g class="gray"><path d="M446,470.25 C446,481.09 446,493.12 446,504.67" class="edge-bg"/><path d="M446,470.25 C446,481.09 446,493.12 446,504.67" class="edge"/><polygon class="arrow" points="449.61,504.67 446,514.97 442.4,504.66"/></g>
+    <g class="gray"><path d="M476.82,595.3 C486.13,606.58 496.5,619.11 506.3,630.98" class="edge-bg"/><path d="M476.82,595.3 C486.13,606.58 496.5,619.11 506.3,630.98" class="edge"/><polygon class="arrow" points="508.82,628.37 512.6,638.6 503.26,632.96"/></g>
+    <g class="gray"><path d="M546,718.31 C546,728.54 546,739.82 546,750.7" class="edge-bg"/><path d="M546,718.31 C546,728.54 546,739.82 546,750.7" class="edge"/><polygon class="arrow" points="549.61,750.41 546,760.71 542.4,750.41"/></g>
+    <g class="gray"><path d="M600.05,641.7 C624.06,620.44 647,591.4 647,558.01 647,294.51 647,294.51 647,294.51 647,261.76 627.24,232.05 605.2,209.11" class="edge-bg"/><path d="M600.05,641.7 C624.06,620.44 647,591.4 647,558.01 647,294.51 647,294.51 647,294.51 647,261.76 627.24,232.05 605.2,209.11" class="edge"/><polygon class="arrow" points="602.93,211.94 598.12,202.14 607.99,206.8"/></g>
+    <g class="ink"><rect class="node" x="404" y="0.01" width="284" height="76" rx="14"/><circle class="well" cx="435" cy="38.01" r="20"/><use xlink:href="#i-code" transform="translate(421.8,24.81) scale(.55)"/><text x="567" y="32.51" class="main">CLI budgets and explicit</text><text x="567" y="55.51" class="main">mode</text></g>
+    <g class="blue"><rect class="node" x="404" y="123.01" width="284" height="76" rx="14"/><circle class="well" cx="435" cy="161.01" r="20"/><use xlink:href="#i-doc" transform="translate(421.8,147.81) scale(.55)"/><text x="567" y="155.51" class="main">Sequential conversation</text><text x="567" y="178.51" class="main">loop</text></g>
+    <g class="green"><rect class="node" x="321" y="246.01" width="250" height="99" rx="14"/><circle class="well" cx="352" cy="295.51" r="20"/><use xlink:href="#i-wave" transform="translate(338.8,282.31) scale(.55)"/><text x="467" y="278.51" class="main">Native OpenAI SDK:</text><text x="467" y="301.51" class="main">streaming and</text><text x="467" y="324.51" class="main">include_usage</text></g>
+    <g class="blue"><rect class="node" x="0" y="394.01" width="272" height="76" rx="14"/><circle class="well" cx="31" cy="432.01" r="20"/><use xlink:href="#i-send" transform="translate(17.8,418.81) scale(.55)"/><text x="157" y="426.51" class="main">SambaNova API in live</text><text x="157" y="449.51" class="main">mode</text></g>
+    <g class="green"><rect class="node" x="299" y="394.01" width="294" height="76" rx="14"/><circle class="well" cx="330" cy="432.01" r="20"/><use xlink:href="#i-grid" transform="translate(316.8,418.81) scale(.55)"/><text x="467" y="426.51" class="main">Synthetic MockTransport</text><text x="467" y="449.51" class="main">in demo mode</text></g>
+    <g class="green"><rect class="node" x="318" y="519.01" width="256" height="76" rx="14"/><circle class="well" cx="349" cy="557.01" r="20"/><use xlink:href="#i-check" transform="translate(335.8,543.81) scale(.55)"/><text x="467" y="551.51" class="main">Text events and final</text><text x="467" y="574.51" class="main">usage</text></g>
+    <g class="violet"><rect class="node" x="397.5" y="642.02" width="297" height="76" rx="14"/><circle class="well" cx="428.5" cy="680.02" r="20"/><use xlink:href="#i-shield" transform="translate(415.3,666.82) scale(.55)"/><text x="567" y="674.52" class="main">Validate finish event,</text><text x="567" y="697.52" class="main">timings and token counts</text></g>
+    <g class="ink"><rect class="node" x="426.5" y="765.02" width="239" height="76" rx="14"/><circle class="well" cx="457.5" cy="803.02" r="20"/><use xlink:href="#i-check" transform="translate(444.3,789.82) scale(.55)"/><text x="567" y="797.52" class="main">Per-turn JSON and</text><text x="567" y="820.52" class="main">conservative totals</text></g>
+    <g class="gray"><rect class="pill" x="651" y="396.01" width="154" height="72" rx="10"/><text x="728" y="416.61" class="badge">Append assistant</text><text x="728" y="437.61" class="badge">answer and</text><text x="728" y="458.61" class="badge">follow-up</text></g>
+  </g>
+</svg>
