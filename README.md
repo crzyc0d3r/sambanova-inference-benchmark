@@ -29,20 +29,9 @@ Live mode sends billed requests to `https://api.sambanova.ai/v1`, with model `GL
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    C[CLI budgets and explicit mode] --> L[Sequential conversation loop]
-    L --> S[Native OpenAI SDK: streaming and include_usage]
-    S --> P[SambaNova API in live mode]
-    S --> F[Synthetic MockTransport in demo mode]
-    P --> E[Text events and final usage]
-    F --> E
-    E --> V[Validate finish event, timings and token counts]
-    V --> R[Per-turn JSON and conservative totals]
-    V -->|Append assistant answer and follow-up| L
-```
+![SambaNova Inference Benchmark workflow from CLI budgets and explicit mode to Per-turn JSON and conservative totals](docs/architecture.svg)
 
-## CODE MAP
+## Code map
 
 | File | Responsibility and connections |
 |---|---|
